@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.986175,
+  "expected_recall": 0.886128,
+  "expected_f1": 0.933479,
+  "how_you_measured": "I split the 2,500 sample_key.csv A record IDs by a deterministic SHA-256 rule into 1,762 development records and 738 reserved records, keeping all pairs for each A record together. Threshold 98 maximized pair-level F1 on the development split. I compared matches.csv against the known pairs for the reserved IDs, including sampled records with no match. This gave 428 true positives, 6 false positives, and 55 false negatives. Earlier candidate diagnostics used the full sample. These figures estimate performance on unseen data."
+}
