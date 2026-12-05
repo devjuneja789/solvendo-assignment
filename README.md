@@ -11,3 +11,13 @@ From `solvendo-problem-a/`, supply the two registers from the assignment and run
 ```
 
 The [Problem A folder](solvendo-problem-a/) includes the matcher, [generated matches](solvendo-problem-a/matches.csv), and [score estimate](solvendo-problem-a/claims.json). The reserved sample yielded 98.62% precision, 88.61% recall, and 93.35% F1. See the [setup and verification instructions](solvendo-problem-a/SETUP.md) to reproduce the run and score.
+
+## Problem B — The Verifier
+
+Problem B evaluates 30 claims against public primary sources as of December 4, 2026. The answers include a verdict, confidence, citation, and one line of reasoning for each claim. The confidence-based estimates are 29 correct and an average Brier score of 0.047465. [Answers](solvendo-problem-b/answers.json) · [Score estimate](solvendo-problem-b/claims_check.json) · [Evidence notes](solvendo-problem-b/evidence.json)
+
+Run the assignment's format checker from `solvendo-problem-b/`.
+
+```sh
+python3 check_format.py answers.json claims.json
+```

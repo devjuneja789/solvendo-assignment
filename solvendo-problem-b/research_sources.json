@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-12-04",
+  "batches": [
+    {
+      "topic": "BBNJ Agreement status and text",
+      "claim_ids": ["c-01", "c-19", "c-28"],
+      "sources": {
+        "UN depositary status dated December 4": "https://treaties.un.org/PAGES/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-10&src=TREATY",
+        "UN certified text": "https://www.un.org/bbnjagreement/en/bbnj-agreement/certified-true-copy"
+      },
+      "check": "Confirm the entry-into-force date and Article 68(1), then compare signatures and parties as separate counts."
+    },
+    {
+      "topic": "Rome Statute status and text",
+      "claim_ids": ["c-05", "c-09", "c-13", "c-24"],
+      "sources": {
+        "UN depositary status": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=18&mtdsg_no=XVIII-10&src=IND",
+        "ICC text, Article 126": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf#page=88"
+      },
+      "check": "Verify the parties total against dated depositary actions. Read the US and Russian entries and footnotes, and distinguish Article 126's rule from the date the depositary records."
+    },
+    {
+      "topic": "Arms Trade Treaty",
+      "claim_ids": ["c-08", "c-17", "c-20"],
+      "sources": {
+        "UN depositary status": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-8&src=IND",
+        "US communication circulated by the UN depositary": "https://treaties.un.org/doc/Publication/CN/2019/CN.314.2019-Eng.pdf"
+      },
+      "check": "Check the entry-into-force date, parties total, and actual wording of the US communication."
+    },
+    {
+      "topic": "Paris Agreement",
+      "claim_ids": ["c-10", "c-22"],
+      "sources": {
+        "UN depositary status and US footnote": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=27&clang=_en&mtdsg_no=XXVII-7-d&src=TREATY",
+        "UN notice of the second US withdrawal": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+      },
+      "check": "Check the agreement's entry-into-force date and the full effective-date chronology of US withdrawals through the cutoff."
+    },
+    {
+      "topic": "Treaty on the Prohibition of Nuclear Weapons status",
+      "claim_ids": ["c-15", "c-16", "c-26"],
+      "sources": {
+        "UN depositary status": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=IND",
+        "UN notice of Tonga's treaty action": "https://treaties.un.org/doc/Publication/CN/2026/CN.269.2026-Eng.pdf"
+      },
+      "check": "Confirm entry into force, the parties total at the cutoff, and the type of legal action recorded for Tonga."
+    },
+    {
+      "topic": "WTO membership and accession",
+      "claim_ids": ["c-02", "c-11", "c-21"],
+      "sources": {
+        "WTO members and observers roster": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+        "WTO record of the Comoros and Timor-Leste accession instruments": "https://www.wto.org/english/news_e/news24_e/acc_22jul24_e.htm",
+        "WTO Comoros accession record": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm"
+      },
+      "check": "Check membership totals, effective accession dates, and membership order."
+    },
+    {
+      "topic": "NATO founding and accession records",
+      "claim_ids": ["c-03", "c-06", "c-14", "c-25", "c-30"],
+      "sources": {
+        "NATO membership and accession history": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+        "NATO announcement of Sweden's accession": "https://www.nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato",
+        "NATO record of North Macedonia's accession": "https://www.nato.int/en/about-us/organization/relations-with-the-republic-of-north-macedonia-archived"
+      },
+      "check": "Check the founding signatories and distinguish application, signature, and formal accession dates."
+    },
+    {
+      "topic": "Hungary and an alleged internal legal assessment",
+      "claim_ids": ["c-04"],
+      "sources": {
+        "ICC cooperation decision, ICC-01/18-462": "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180c2a33e.pdf",
+        "Hungarian National Assembly debate": "https://www.parlament.hu/naplo42/151/n151_0036.htm"
+      },
+      "check": "Search for the assessment or an official record of its commissioning and conclusion. The ICC decision provides context about the legal obligations under discussion."
+    },
+    {
+      "topic": "Tonga and the TPNW accession ordinal",
+      "claim_ids": ["c-07"],
+      "sources": {
+        "UN notice of Tonga's accession": "https://treaties.un.org/doc/Publication/CN/2026/CN.269.2026-Eng.pdf",
+        "UN depositary list of treaty actions": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=IND"
+      },
+      "check": "Use the notice and dated depositary table to distinguish deposit, the effective date for Tonga, and the number of parties versus the combined number of parties and signatories."
+    },
+    {
+      "topic": "Private positions at a WTO General Council session",
+      "claim_ids": ["c-12"],
+      "sources": {
+        "WTO General Council calendar and document links": "https://www.wto.org/english/theWto_e/gcounc_e/gcounc_e.htm",
+        "WTO General Council ePortal for minutes and outcomes": "https://www.wto.org/english/thewto_e/gcounc_e/gc_matters_discussed_e.htm"
+      },
+      "check": "Identify the last eligible meeting and check whether any published minutes or reports establish the alleged private majority position."
+    },
+    {
+      "topic": "UN Treaty Section staffing during the 2026 liquidity measures",
+      "claim_ids": ["c-18"],
+      "sources": {
+        "Proposed legal affairs budget, A/80/6 (Sect. 8), Annex I": "https://digitallibrary.un.org/record/4081129/files/A_80_6_%28Sect._8%29-EN.pdf#page=79",
+        "Secretary-General's revised estimates, A/80/400": "https://digitallibrary.un.org/record/4090039/files/A_80_400-EN.pdf",
+        "General Assembly budget decision, A/RES/80/242": "https://digitallibrary.un.org/record/4098841/files/A_RES_80_242-EN.pdf"
+      },
+      "check": "Look for a change to the Treaty Section's own staffing, distinguishing budgeted posts and office-wide cuts from people actually assigned to the section."
+    },
+    {
+      "topic": "Alleged confidential IAEA verification timetable",
+      "claim_ids": ["c-23"],
+      "sources": {
+        "IAEA Director General's November 2026 public Board statement": "https://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-18-november-2026"
+      },
+      "check": "Look for a specific report identifier and any declassified publication or official description of the alleged annex and its contents."
+    },
+    {
+      "topic": "Alleged privately circulated TPNW Review Conference draft",
+      "claim_ids": ["c-27"],
+      "sources": {
+        "UN conference information note, TPNW/2026/INF/1": "https://digitallibrary.un.org/record/4122813",
+        "UN public conference meeting recordings": "https://webtv.un.org/en/asset/k1c/k1czwqdhw9"
+      },
+      "check": "Look for public proceedings or official acknowledgements of the alleged private draft and withdrawal, with a publication-date check against the cutoff."
+    },
+    {
+      "topic": "Open and closed BBNJ drafting sessions",
+      "claim_ids": ["c-29"],
+      "sources": {
+        "Conference President's report of the fifth session": "https://www.un.org/bbnj/sites/default/files/20230627icg5reportfinalcirc.pdf",
+        "Programme of work for the further resumed fifth session": "https://www.un.org/bbnj/sites/default/files/programmeofwork.pdf"
+      },
+      "check": "Identify the drafting body and check whether the official proceedings provide a complete breakdown by access status."
+    }
+  ]
+}

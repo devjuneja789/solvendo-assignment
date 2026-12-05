@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.047465,
+  "how_you_measured": "I audited all 30 verdicts against the official documents or public records checked for each claim. I used the stated confidence for each verdict as my estimated probability of being correct and summed those probabilities, giving 29.25 expected correct before rounding. For expected Brier score, I assigned that probability to the selected verdict and split the remainder equally across the other two verdicts. I then computed the probability-weighted squared error across the three possible outcomes for each claim and averaged across the 30 claims. These are estimates based on my evidence and confidence judgments. The official answer key is unavailable."
+}
